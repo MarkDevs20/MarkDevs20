@@ -60,7 +60,7 @@
 | `frontend` | Angular, TypeScript, JavaScript, RxJS, SCSS, Figma |
 | `backend` | Node.js, Express.js, REST API |
 | `cloud` | AWS lambda, AWS lightsail, AWS eventbridge, Microsoft Azure, Cloudflare, Railway, Supabase |
-| `tools` | Git, GitHub, Postman, curl, Fedora security, Jira |
+| `tools` | Git, GitHub, Postman, curl, Fedora security, Jira, Grafana K2 |
 
 ## ./current
 
