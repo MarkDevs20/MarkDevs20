@@ -57,8 +57,8 @@
 
 | area | skills |
 | --- | --- |
-| `frontend` | Angular, TypeScript, JavaScript, RxJS, SCSS, Figma |
-| `backend` | Node.js, Express.js, REST API |
+| `frontend` | Angular, Tauri2, TypeScript, JavaScript, RxJS, SCSS, Figma |
+| `backend` | Node.js, Express.js, REST API, Rust, SqLite, Postgresql |
 | `cloud` | AWS lambda, AWS lightsail, AWS eventbridge, Microsoft Azure, Cloudflare, Railway, Supabase |
 | `tools` | Git, GitHub, Postman, curl, Fedora security, Jira, Grafana K2 |
 
