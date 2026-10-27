@@ -18,6 +18,8 @@
   />
 </p>
 
+<a href="https://ghcommits.com/u/MarkDevs20"><img src="https://ghcommits.com/api/badge/MarkDevs20.svg" alt="GitHub Commits Badge" /></a>
+
 <img
   src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2400&pause=700&color=E21D38&center=true&vCenter=true&width=820&lines=Suki+Founder;Software+Engineer;Frontend+Developer."
   alt="terminal typing animation"
