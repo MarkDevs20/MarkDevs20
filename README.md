@@ -1,72 +1,41 @@
-<div align="center">
+<!-- The daily workflow renders wrapped/cards.mjs and wrapped/projects.mjs. Original app logos live in assets/. -->
 
-```txt
-               __  ___   ___    ____    __ __   ____   ______ _    __
-              /  |/  /  /   |  / __ \  / //_/  / __ \ / ____/| |  / /
-             / /|_/ /  / /| | / /_/ / / ,<    / / / // __/   | | / /
-            / /  / /  / ___ |/ _, _/ / /| |  / /_/ // /___   | |/ /
-           /_/  /_/  /_/  |_/_/ |_| /_/ |_| /_____//_____/   |___/
-
-        mark@fedora:~$ ./profile --skills --no-noise
-```
-
-<p>
-  <code>mark@fedora:~$ cat /var/log/profile.views</code>
-  <img
-    src="https://komarev.com/ghpvc/?username=MarkDevs20&style=flat-square&color=red&label=views"
-    alt="profile views"
-  />
+<p align="center">
+  <a href="https://www.markanthonydelacruz.dev/">
+    <img src="wrapped/cards/hero.svg" width="100%" alt="Markthropic · GitHub Wrapped · Software Engineer" />
+  </a>
 </p>
 
-<a href="https://ghcommits.com/u/MarkDevs20"><img src="https://ghcommits.com/api/badge/MarkDevs20.svg" alt="GitHub Commits Badge" /></a>
+<p align="center">
+  <a href="https://www.markanthonydelacruz.dev/"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/mark-anthony-dela-cruz-675b62386/"><b>LinkedIn</b></a> ·
+  <a href="https://github.com/MarkDevs20?tab=repositories"><b>Repositories</b></a> ·
+  <a href="mailto:markanthony.devs@gmail.com"><b>Email</b></a>
+</p>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2400&pause=700&color=E21D38&center=true&vCenter=true&width=820&lines=Suki+Founder;Software+Engineer;Frontend+Developer."
-  alt="terminal typing animation"
-/>
+<p align="center">
+  <img src="wrapped/cards/stats.svg" width="100%" alt="Markthropic’s GitHub contributions, longest streak, most active month, weekday and peak day" />
+</p>
 
-<br><br>
+<p align="center">
+  <img src="wrapped/cards/stack.svg" width="100%" alt="Fedora Linux. Angular with TypeScript, Express with JavaScript, Spring Boot with Java, and Tauri 2 with Rust. Cloud and monitoring tools include AWS, Azure, Cloudflare and Grafana K2." />
+</p>
 
-<img
-  src="assets/asc11.gif"
-  alt="ascii terminal animation"
-  width="560"
-/>
+<p align="center">
+  <img src="wrapped/cards/projects.svg" width="100%" alt="Projects I’ve shipped" />
+</p>
 
-<br><br>
+<p align="center">
+  <img src="wrapped/cards/suki.svg" width="49%" alt="Suki · Point of sale and inventory management for stores" />
+  <a href="https://tarabaguio.everydaysuki.com/"><img src="wrapped/cards/tara-baguio.svg" width="49%" alt="Tara Baguio · Free jeepney route and fare guide · Try it now" /></a>
+</p>
 
-<a href="https://www.markanthonydelacruz.dev/" target="_blank">
-  <img
-    src="https://img.shields.io/badge/%24_Open_Portfolio-E21D38?style=for-the-badge&logo=firefox&logoColor=white"
-    alt="Open Portfolio"
-    height="52"
-  />
-</a>
+<p align="center">
+  <img src="wrapped/cards/fms.svg" width="100%" alt="FMS · Financial Management System" />
+</p>
 
-</div>
-
-<br>
-
-```txt
-+--------------------------------------------------------------+
-| USER     MarkDevs20                                          |
-| OS       Fedora Linux                                        |
-| FOCUS    frontend, backend, cloud, development tools         |
-+--------------------------------------------------------------+
-```
-
-## ./skills
-
-| area | skills |
-| --- | --- |
-| `frontend` | Angular, Tauri2, TypeScript, JavaScript, RxJS, SCSS, Figma |
-| `backend` | Node.js, Express.js, REST API, Rust, SqLite, Postgresql |
-| `cloud` | AWS lambda, AWS lightsail, AWS eventbridge, Microsoft Azure, Cloudflare, Railway, Supabase |
-| `tools` | Git, GitHub, Postman, curl, Fedora security, Jira, Grafana K2 |
-
-## ./current
-
-```sh
-$ status
-01101000 01101111 01110100 01100100 01101111 01100111 00100000 01101110 01100001
-```
+<!-- Komarev counts visits via the pixel. The daily workflow reads the total for the views card. -->
+<p align="center">
+  <a href="https://ghcommits.com/u/MarkDevs20"><img src="wrapped/cards/rank.svg" width="49%" alt="Markthropic’s GitHub commit rank on GHCommits" /></a>
+  <img src="wrapped/cards/views.svg" width="49%" alt="Markthropic’s GitHub profile views" /><img src="https://komarev.com/ghpvc/?username=MarkDevs20&amp;style=pixel" width="1" height="1" alt="" />
+</p>
